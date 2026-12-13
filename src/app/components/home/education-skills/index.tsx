@@ -40,7 +40,7 @@ const EducationSkills = () => {
           />
           <div className="relative z-10 py-16 md:py-32">
             <div className="flex items-center justify-between gap-2 border-b border-black pb-7 mb-9 xl:mb-16">
-              <h2>Education & Skills</h2>
+              <h2>Educación y Habilidades</h2>
               <p className="text-xl text-blue-500">( 03 )</p>
             </div>
             
