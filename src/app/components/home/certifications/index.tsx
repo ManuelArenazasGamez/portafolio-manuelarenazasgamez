@@ -68,15 +68,16 @@ const CertificationsSec = () => {
                                 <div className="pl-6 sm:pl-0">
                                     <p className="leading-relaxed text-base text-gray-700">{cert.description}</p>
                                     {cert.url && (
-                                        <a
-                                            href={cert.url}
-                                            target="_blank"
-                                            rel="noopener noreferrer"
-                                            className="mt-2 inline-block text-primary underline"
-                                        >
-                                            Ver constancia
-                                        </a>
-                                    )}
+    <a
+        href={cert.url}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="mt-3 inline-flex items-center gap-1.5 rounded-full border border-primary px-4 py-1.5 text-sm font-medium text-primary transition-colors duration-300 hover:bg-primary hover:text-white"
+    >
+        Ver constancia
+        <span aria-hidden="true">↗</span>
+    </a>
+)}
                                 </div>
                             </div>
                         ))}
