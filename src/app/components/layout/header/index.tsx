@@ -14,8 +14,8 @@ const Header = () => {
                         </div>
 
                         <a
-                            href="/documents/CV_Manuel_Arenazas_Gámez.pdf"
-                            download="CV-Manuel_Arenazas_Gámez.pdf"
+                            href="/documents/CV_Manuel_Arenazas_Gamez.pdf"
+                            download="CV-Manuel_Arenazas_Gamez.pdf"
                             className="inline-block w-fit py-2 sm:py-3 md:py-5 px-4 sm:px-5 md:px-7 border border-primary rounded-full group hover:bg-primary transition-colors duration-300"
                         >
                             <span className="text-xl font-medium text-black group-hover:text-white transition-colors duration-300">
