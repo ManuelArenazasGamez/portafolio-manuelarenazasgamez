@@ -32,7 +32,7 @@ const EducationSkills = () => {
       <div className="border-t border-softGray overflow-hidden">
         <div className="container relative z-10">
           <Image
-            src={getImgPath("/images/home/education-skill/edu-skill-vector.svg")}
+            src={getImgPath("/images/home/education-skill/edu-skill-vector2.png")}
             alt="vector"
             width={260}
             height={170}

@@ -26,7 +26,7 @@ const AboutMe = () => {
               <div className="w-[303px] h-[440px] hidden lg:flex">
                 {/* Puedes reemplazar esta imagen después con una foto tuya profesional */}
                 <Image
-                  src={getImgPath("/images/home/about-me/about-banner-img.svg")}
+                  src={getImgPath("/images/home/about-me/about-banner-img2.png")}
                   alt="Manuel Arenazas - Perfil"
                   width={303}
                   height={440}
